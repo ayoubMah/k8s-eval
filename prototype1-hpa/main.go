@@ -7,7 +7,7 @@ import (
 )
 
 func stressHandler(w http.ResponseWriter, r *http.Request) {
-	// CPU-intensive: compute primes up to 1,000,000 huh
+	
 	count := 0
 	for i := 2; i < 1_000_000; i++ {
 		isPrime := true
